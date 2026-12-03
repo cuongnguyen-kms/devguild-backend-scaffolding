@@ -1,6 +1,6 @@
 # Claude Code Adapter
 
-This adapter is optional. It adds a command and two skills for Claude Code. It holds no rules of its own. Every rule, choice and default lives in the neutral documents, starting with `backend-scaffold/AGENTS.md`.
+This adapter is optional. It adds a command and three skills for Claude Code. It holds no rules of its own. Every rule, choice and default lives in the neutral documents, starting with `backend-scaffold/AGENTS.md`.
 
 ## Contents
 
@@ -9,6 +9,7 @@ This adapter is optional. It adds a command and two skills for Claude Code. It h
 | `.claude/commands/setup-backend.md` | Starts a run: read `backend-scaffold/AGENTS.md` and follow its workflow. |
 | `.claude/skills/scaffold-backend/SKILL.md` | The scaffold step, by the entry guide. |
 | `.claude/skills/verify-backend/SKILL.md` | The verify step and the compliance report, by the entry guide. |
+| `.claude/skills/add-feature/SKILL.md` | Adds one more resource to a scaffolded backend, by the sample resource pass (SPEC-005). |
 
 ## Install
 
