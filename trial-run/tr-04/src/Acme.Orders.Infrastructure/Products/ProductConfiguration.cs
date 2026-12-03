@@ -1,0 +1,19 @@
+using Acme.Orders.Domain.Products;
+using Acme.Orders.Infrastructure.Persistence;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
+namespace Acme.Orders.Infrastructure.Products;
+
+internal sealed class ProductConfiguration : IEntityTypeConfiguration<Product>
+{
+    public void Configure(EntityTypeBuilder<Product> builder)
+    {
+        builder.ToTable("products");
+        builder.ConfigureBase();
+        builder.Property(p => p.Sku).HasColumnName("sku").IsRequired().HasMaxLength(50);
+        builder.Property(p => p.Name).HasColumnName("name").IsRequired().HasMaxLength(200);
+        builder.Property(p => p.Price).HasColumnName("price").HasPrecision(18, 2);
+        builder.HasIndex(p => p.Sku).IsUnique();
+    }
+}

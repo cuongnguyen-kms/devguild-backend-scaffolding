@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <!-- Asp.Versioning.OpenApi is not used: one OpenAPI document per version is mapped by hand (group name v1). -->
+    <NoWarn>$(NoWarn);AV0027;AV0029;AV0030</NoWarn>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Acme.Orders.Api/Acme.Orders.Api.csproj" />
+    <Project Path="src/Acme.Orders.Application/Acme.Orders.Application.csproj" />
+    <Project Path="src/Acme.Orders.Domain/Acme.Orders.Domain.csproj" />
+    <Project Path="src/Acme.Orders.Infrastructure/Acme.Orders.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Acme.Orders.IntegrationTests/Acme.Orders.IntegrationTests.csproj" />
+    <Project Path="tests/Acme.Orders.UnitTests/Acme.Orders.UnitTests.csproj" />
+  </Folder>
+</Solution>
